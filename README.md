@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/dsh-book-reader.svg)](https://www.npmjs.com/package/dsh-book-reader)
 [![license](https://img.shields.io/npm/l/dsh-book-reader.svg)](LICENSE)
-[![DSH](https://img.shields.io/badge/DSH-0.2.x-blue)](https://github.com/deepseek-ai/deepseek-harness)
+[![DSH](https://img.shields.io/badge/DSH-0.3.x-blue)](https://github.com/deepseek-ai/deepseek-harness)
 
 **Read PDFs in DSH together with the model.** A native toolbar on the official PDF preview, plus three tools the model can use to look up the TOC, search the full text, and read pages — page images included, when a formula or diagram needs to be seen.
 

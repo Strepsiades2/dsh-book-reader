@@ -2,7 +2,7 @@
 
 [![npm version](https://img.shields.io/npm/v/dsh-book-reader.svg)](https://www.npmjs.com/package/dsh-book-reader)
 [![license](https://img.shields.io/npm/l/dsh-book-reader.svg)](LICENSE)
-[![DSH](https://img.shields.io/badge/DSH-0.2.x-blue)](https://github.com/deepseek-ai/deepseek-harness)
+[![DSH](https://img.shields.io/badge/DSH-0.3.x-blue)](https://github.com/deepseek-ai/deepseek-harness)
 
 **在 DSH 里和模型一起读 PDF。** 官方 PDF 预览上加一条原生工具栏，并给模型三个工具：查目录、全文搜索、读指定页——公式和图表需要时还能直接看页面图片。
 

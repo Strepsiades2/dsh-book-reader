@@ -12,6 +12,7 @@
 
 import assert from 'node:assert/strict'
 import { createHash } from 'node:crypto'
+import { readFile } from 'node:fs/promises'
 import { registerHooks } from 'node:module'
 
 const STUBS = {
@@ -1923,6 +1924,15 @@ await test('pdf_search strips query wrappers, defaults limit 30, and reports mod
     throw new TypeError('searchPdf: query must be a non-empty string')
   }
   await assertRejectsCode(tool.execute({ path: PDF, query: '---' }, makeExec()), 'PDF_READER_INVALID_QUERY')
+})
+
+await test('manifest accepts the DSH 0.3 runtime through engines.dsh and peer ranges', async () => {
+  const manifest = JSON.parse(await readFile(new URL('../package.json', import.meta.url), 'utf8'))
+  assert.match(manifest.version, /^\d+\.\d+\.\d+$/u)
+  assert.equal(manifest.engines.dsh, '^0.3.0-rc.4')
+  for (const name of ['@deepseek-ai/dsh-llm', '@deepseek-ai/dsh-storage-domain', '@deepseek-ai/dsh-tools']) {
+    assert.equal(manifest.peerDependencies[name], '^0.3.0-rc.4', `${name} peer range`)
+  }
 })
 
 // ---------------------------------------------------------------------------
